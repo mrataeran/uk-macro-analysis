@@ -1,0 +1,77 @@
+Description
+Real GDP of England at market prices
+Real GDP of England at factor cost 
+Real UK GDP at market prices, geographically-consistent estimate based on post-1922 borders
+Real UK GDP at factor cost, geographically-consistent estimate based on post-1922 borders
+Index of real UK GDP at factor cost - based on changing political boundaries, 
+Composite estimate of English and (geographically-consistent) UK real GDP at factor cost
+HP-filter of log of real composite estimate of English and UK real GDP at factor cost
+Real UK gross disposable national income at market prices, constant border estimate
+Real consumption
+Real investment
+Stockbuilding contribution
+Real government consumption of goods and services
+Export volumes
+Import volumes
+Nominal GDP of England at market prices
+Nominal UK GDP at market prices
+Nominal UK GDP at market prices.1
+Population (GB+NI)
+Population (England)
+Employment
+Unemployment rate
+Average weekly hours worked
+Capital Services, whole economy
+TFP growth
+Labour productivity
+Labour productivity.1
+Labour share, whole economy excluding rents
+GDP deflator at market prices
+Export prices
+Import prices
+Terms of Trade
+$ Oil prices
+Earnings per head
+Consumer price index
+Consumer price inflation
+Real consumption wages
+Wholesale/producer price index
+Bank Rate
+Bank Rate.1
+10 year/medium-term government bond yields
+Consols / long-term government bond yields
+Mortgage rates
+Corporate borrowing rate from banks
+Corporate bond yields
+Share prices
+$/£ exchange rate
+Real $/£ exchange rate
+Nominal ERI
+Real ERI
+House price index
+Credit 
+Secured credit
+Bank of England Balance sheet
+Bank of England Balance sheet.1
+Coin in circulation outside the Bank of England
+Notes and coin in circulation
+Monetary base
+M1
+Broad Money 
+Public sector Total Managed Expenditure
+Public sector Total Managed Expenditure.1
+Public Sector Total Receipts
+Public Sector Total Receipts.1
+Public Sector Net Lending(+)/Borrowing(-)
+Public Sector Net Lending(+)/Borrowing(-).1
+UK Public sector debt
+UK Public sector debt.1
+UK Public sector debt.2
+Central Government Gross Debt
+Central Government Gross Debt.1
+Trade deficit
+Trade deficit.1
+Current account 
+Current account .1
+Current account deficit including estimated non-monetary bullion flows
+Current account deficit including estimated non-monetary bullion flows.1

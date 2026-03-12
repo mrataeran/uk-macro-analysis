@@ -1,0 +1,34 @@
+Unemployment Rate vs Trade Deficit Analysis
+=============================================
+
+Summary Statistics
+--------------------
+       Unemployment rate  Trade deficit
+count          88.000000      88.000000
+mean            5.746818   -7427.977273
+std             3.623892   14134.143255
+min             0.280000  -46189.000000
+25%             2.515000   -5612.750000
+50%             5.380000    -378.500000
+75%             8.102500    -103.500000
+max            15.390000    7602.000000
+
+Correlation and Covariance
+---------------------------
+Pearson correlation: -0.04022992991418768
+Spearman correlation: -0.01590320706116553
+Covariance: -2060.6017659352137
+
+Linear Regression Results
+-------------------------
+Slope: -156.90741289611344
+Intercept: -6526.258899433836
+R-squared: 0.0016184472609004524
+P-value: 0.7097849773298435
+Standard error: 420.2359807646679
+
+Interpretation
+--------------
+This analysis examines the association between unemployment rate and trade deficit across observations in the dataset.
+The scatterplot suggests a weak negative relationship, with substantial dispersion and several outliers.
+These results should be interpreted as association only, not causation, especially since year/date was not included.
